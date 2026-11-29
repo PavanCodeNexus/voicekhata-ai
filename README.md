@@ -1,7 +1,7 @@
 # VoiceKhata AI 🎙️📖
 
 > **A hands-free, multilingual voice operating system & append-only financial ledger built for Indian Kirana stores.**  
-> A personal project by Pavan B C, exploring multilingual voice AI and dependable financial record keeping.
+> A exploring multilingual voice AI and dependable financial record keeping.
 
 [![CI/CD Pipeline](https://github.com/PavanCodeNexus/voicekhata-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/PavanCodeNexus/voicekhata-ai/actions/workflows/ci.yml)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.110.0-009688.svg?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
@@ -316,6 +316,5 @@ Detailed engineering specifications are available in the [docs/](docs/) folder:
 
 ---
 
-## 👤 Personal Project
 
 - **Pavan B C** — [@PavanCodeNexus](https://github.com/PavanCodeNexus)
