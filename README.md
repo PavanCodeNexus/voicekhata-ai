@@ -1,7 +1,7 @@
 # VoiceKhata AI 🎙️📖
 
 > **A hands-free, multilingual voice operating system & append-only financial ledger built for Indian Kirana stores.**  
-> Built for **BOLBHARAT - The Gnani Voice AI Innovation Challenge** (Track PS2: Voice Khata for Kirana Stores).
+> A personal project by Pavan B C, exploring multilingual voice AI and dependable financial record keeping.
 
 [![CI/CD Pipeline](https://github.com/PavanCodeNexus/voicekhata-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/PavanCodeNexus/voicekhata-ai/actions/workflows/ci.yml)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.110.0-009688.svg?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
@@ -181,7 +181,7 @@ voicekhata-ai/
 | **Spoken Self-Correction** | If the shopkeeper says *"Nahi, 430 nahi 340 rupaye"*, the engine voids the prior entry and writes a replacement linked by `replaces_txn_id`. |
 | **Name Disambiguation** | If multiple customers match (*"Ramesh Sharma"* vs *"Ramesh Verma"*), the system pauses and asks a natural spoken clarification question. |
 | **Integer Paise Precision** | Money is stored strictly in integer paise (`BIGINT`), eliminating IEEE 754 floating-point rounding errors. |
-| **Street Noise Simulation** | In-browser Web Audio API brown-noise simulator lets evaluators stress-test speech recognition under 65dB market noise. |
+| **Street Noise Simulation** | In-browser Web Audio API brown-noise simulation supports speech recognition stress testing under 65dB market noise. |
 | **1-Click WhatsApp & PDF Parchi** | Generates lightweight PDF bills and pre-filled WhatsApp reminders in Kannada or Hindi with UPI payment links. |
 
 ---
@@ -247,7 +247,7 @@ docker run -p 8000:8000 --env-file .env voicekhata-ai
 
 ---
 
-## 🧪 Testing & Evaluation
+## 🧪 Testing
 
 Execute the test suite covering numeral parsing, direction rules, relative dates, and end-to-end multi-turn dialog:
 
@@ -296,7 +296,7 @@ flowchart LR
 
 - **Turn-1 Disclosure:** In accordance with the *Digital Personal Data Protection (DPDP) Act 2023*, the system transparently identifies itself as an automated AI assistant on the first voice turn.
 - **Append-Only Immutability:** Financial ledger records cannot be arbitrarily overwritten or destroyed; corrections preserve a complete audit trail.
-- **Privacy by Design:** Phone numbers and sensitive customer records are safeguarded; synthetic names are used for all evaluation benchmarks.
+- **Privacy by Design:** Phone numbers and sensitive customer records are safeguarded; synthetic names are used throughout demo data.
 - **Zero Ambient Listening:** Push-to-talk gating ensures microphones are never streaming audio without deliberate shopkeeper action.
 
 ---
@@ -316,8 +316,6 @@ Detailed engineering specifications are available in the [docs/](docs/) folder:
 
 ---
 
-## 👤 Developer
+## 👤 Personal Project
 
 - **Pavan B C** — [@PavanCodeNexus](https://github.com/PavanCodeNexus)
-- Event: **BOLBHARAT - The Gnani Voice AI Innovation Challenge**
-- Track: **PS2 — Voice Khata for Kirana Stores**
